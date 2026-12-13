@@ -37,13 +37,13 @@ This is a simple Rock Paper Scissors game developed using Python. The user plays
 python rockpaperscissor_project1.py
 
 📷 Sample Output
-
+```text
 type o for rock,type 1 for paper,type 2 for scissor :0
 🪨
-2
+computer_choice : 2
 ✂️
 you win
-
+```
 👩‍💻 Author
 
 Created as a beginner Python programming project.
