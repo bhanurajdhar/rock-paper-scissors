@@ -45,7 +45,7 @@ computer_choice : 2
 you win
 ```
 👩‍💻 Author
-
+Bhanusree Rajdhar
 Created as a beginner Python programming project.
 
 📂 Repository
