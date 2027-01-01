@@ -50,4 +50,4 @@ Created as a beginner Python programming project.
 
 📂 Repository
 
-[Rock Paper Scissors - GitHub] (https://github.com/bhanurajdhar/rock-paper-scissors)
+[Rock Paper Scissors - GitHub](https://github.com/bhanurajdhar/rock-paper-scissors)
